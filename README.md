@@ -39,7 +39,7 @@ Desktop activity simulator with a glassmorphic launcher menu. Built with Python 
 ## Installation
 
 ```bash
-git clone https://github.com/Stefs-Time/MakeMeLookBusy.git
+git clone https://github.com/Stefs-Time/WorkFacade.git
 cd MakeMeLookBusy
 pip install -r requirements.txt
 ```
